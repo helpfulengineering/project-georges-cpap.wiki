@@ -1,0 +1,1 @@
+DISCLAIMER: THIS IS NOT A MEDICAL DEVICE. These designs and documents are for experimental purposes ONLY and no warranty as to fitness or function is provided. The pressures created by this device are DANGEROUS and can cause barotrauma (i.e. lungs go POP, you go PLOP).
