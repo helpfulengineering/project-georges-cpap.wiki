@@ -1,0 +1,1 @@
+Did you read the disclaimer? Read it again. The content of this page is purely theoretical, does not constitute medical advice, and might kill the user if actually implemented. 
